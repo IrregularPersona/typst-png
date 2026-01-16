@@ -2187,15 +2187,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "typst-png"
-version = "0.1.0"
-dependencies = [
- "tiny-skia",
- "typst",
- "typst-render",
-]
-
-[[package]]
 name = "typst-realize"
 version = "0.14.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2300,6 +2291,15 @@ dependencies = [
  "siphasher",
  "thin-vec",
  "unicode-math-class",
+]
+
+[[package]]
+name = "typst_png"
+version = "0.1.0"
+dependencies = [
+ "tiny-skia",
+ "typst",
+ "typst-render",
 ]
 
 [[package]]
